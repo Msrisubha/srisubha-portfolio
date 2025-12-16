@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Subha Madhesan | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    header { padding: 60px 20px; text-align: center; background: linear-gradient(135deg, #2563eb, #1e40af); }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.1rem; opacity: 0.9; }
+    section { max-width: 1000px; margin: auto; padding: 50px 20px; }
+    h2 { color: #60a5fa; margin-bottom: 20px; font-size: 1.8rem; }
+    .card { background: #020617; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+    .skills span { display: inline-block; background: #1e293b; padding: 8px 14px; border-radius: 20px; margin: 6px; font-size: 0.9rem; }
+    .project h3 { color: #93c5fd; margin-bottom: 8px; }
+    footer { text-align: center; padding: 30px 20px; background: #020617; }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sri Subha Madhesan</h1>
+  <p>Computer Science Engineer | Web & Software Development Enthusiast</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      Motivated Computer Science Engineering graduate with a strong foundation in Java, SQL, and Web Development.
+      Passionate about problem-solving, coding, and building secure, scalable applications. Quick learner with
+      strong analytical and teamwork skills.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+  <div class="card skills">
+    <span>Java</span>
+    <span>SQL</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Problem Solving</span>
+    <span>Basic Data Structures</span>
+    <span>MS Office</span>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="card project">
+    <h3>Medico-Legal Record Management Application</h3>
+    <p>
+      Web-based system using Blockchain for secure and tamper-proof medico-legal records.
+      Implemented OTP-based authentication and admin access control.
+      Integrated real-time email notifications for prescriptions and scan reports.
+    </p>
+  </div>
+
+  <div class="card project">
+    <h3>Text Detection & Sentiment Analysis Model</h3>
+    <p>
+      Built using Microsoft Azure OpenAI Services to detect text and classify neutral sentiments.
+      Improved accuracy through AI-based text processing and team collaboration.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Internships</h2>
+  <div class="card">
+    <p><strong>Mind IT Company, Trichy (July 2024)</strong><br/>Cloud Computing fundamentals and game development model.</p>
+    <br/>
+    <p><strong>Marcello Tech Company, Trichy (July 2023)</strong><br/>Basics of Full Stack Development.</p>
+    <br/>
+    <p><strong>New Mobile Technology, Coimbatore (July 2022)</strong><br/>Chip-level testing and mobile device debugging.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <p><strong>B.E – Computer Science and Engineering</strong><br/>
+    Tagore Institute of Engineering and Technology (Anna University)<br/>
+    CGPA: 7.83 | Passed Out: 2025</p>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: <a href="mailto:subhamadhesan@gmail.com">subhamadhesan@gmail.com</a></p>
+    <p>Phone: +91 96774 22175</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/srisubha" target="_blank">linkedin.com/in/srisubha</a></p>
+    <p>Location: Salem, Tamil Nadu</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Sri Subha Madhesan</p>
+</footer>
+
+</body>
+</html>
